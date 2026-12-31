@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>桃源同游 · 0.7.3.2 联机手册</title>
+<style>
+:root{--paper:#faf6ea;--ink:#223f38;--soft:#53645e;--pine:#155545;--dark:#153f38;--verm:#973a2c;--gilt:#cba05e;--line:#d9cfb4;--milk:#fffcf3;--mist:#e7efe2;--serif:"Songti SC","STSong","SimSun",serif}
+*{box-sizing:border-box}html{scroll-padding-top:1.6rem}body{margin:0;background:var(--paper);font:16px/1.8 "Microsoft YaHei",system-ui,sans-serif;color:var(--ink);overflow-wrap:anywhere}
+a{color:var(--pine);text-decoration-thickness:1px;text-underline-offset:.25em}a:hover{text-decoration:underline;color:var(--verm)}
+a:focus-visible,summary:focus-visible{outline:3px solid #ba641d;outline-offset:3px}
+.wrap{margin:auto;max-width:1150px;padding-inline:clamp(18px,4.6vw,56px)}
+header{background:var(--dark);color:#fff8e2;position:relative;overflow:hidden;border-bottom:4px solid var(--gilt)}
+header .wrap{position:relative;padding-top:36px;padding-bottom:42px}header .copy{width:min(710px,79%);position:relative;z-index:1}
+.edition{letter-spacing:.18em;font-size:13px;color:#ecdaae}h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.34;text-wrap:balance}
+h1{font-size:clamp(38px,5.6vw,72px);margin:.13em 0 .19em;letter-spacing:.07em}
+h1 small{font:500 17px/1.6 "Microsoft YaHei",sans-serif;letter-spacing:.08em;white-space:nowrap;color:#e9d8ae}
+header p{max-width:590px;margin:8px 0 24px;font-size:17px;color:#f4efdc}
+header .art{position:absolute;bottom:0;right:-16px;width:44%;max-height:100%;opacity:.88}
+header a{background:#f4e2b8;color:var(--dark);text-decoration:none;display:inline-block;padding:7px 18px;border-radius:5px;font-weight:bold;margin:4px 8px 0 0}header a+ a{background:none;color:#fff7df;border:1px solid #b8c8b7;padding:6px 17px}header a:hover{background:#fff7df;color:var(--dark)}
+.layout{display:grid;grid-template-columns:178px minmax(0,1fr);gap:clamp(28px,5vw,68px);padding-top:38px}
+nav{align-self:start;position:sticky;top:24px;max-height:90vh;overflow:auto;padding-right:8px}
+nav strong{display:block;font-size:13px;letter-spacing:.18em;color:var(--soft);border-bottom:2px solid var(--gilt);padding:0 0 10px}
+nav a{display:block;padding:8px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:15px}
+nav span{color:var(--verm);font-size:13px;font-variant-numeric:tabular-nums;padding-right:8px}
+main{min-width:0}section{padding:0 0 30px;margin:0 0 34px;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(24px,3.4vw,34px);margin:0 0 .5em;color:var(--dark)}
+h2 span{display:inline-grid;place-items:center;font:600 14px/1.1 "Microsoft YaHei",sans-serif;vertical-align:.24em;margin-right:.9em;width:32px;height:32px;border:1px solid var(--verm);box-shadow:inset 0 0 0 2px var(--paper);background:var(--verm);color:white;border-radius:4px}
+h3{font-size:21px;margin:1.05em 0 .35em;color:var(--pine)}p{margin:.45em 0 .85em}b,strong{color:var(--dark)}
+ul,ol{padding-left:1.45rem;margin:6px 0 14px}li{padding-left:.16rem}li+li{margin-top:6px}li::marker{color:var(--verm);font-weight:700}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0}
+.card{padding:20px;background:var(--milk);border:1px solid var(--line);border-top:3px solid var(--pine);border-radius:8px}
+.card:nth-child(2){border-top-color:var(--verm)}.card h3{margin-top:0}.card>:last-child{margin-bottom:0}
+.note{margin:16px 0 8px;padding:13px 18px;border-left:4px solid var(--pine);background:var(--mist);border-radius:0 5px 5px 0}.note.caution{background:#f9e9d9;border-color:var(--verm)}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:15px;background:var(--milk)}
+th,td{text-align:left;padding:.7em .9em;border:1px solid var(--line);vertical-align:top}
+thead th{background:#24574a;color:#fff8e2;border-color:#456d60}tbody th{font-weight:600;color:var(--dark)}tr:nth-child(even){background:#f6f1e2}
+.rights th:nth-child(1){width:26%}.rights th:nth-child(2){width:14%}.rights td:nth-child(2){white-space:nowrap;font-size:14px}
+.on{color:var(--pine);font-weight:650}.off{color:var(--verm)}
+.keys th{width:26%}kbd{display:inline-block;white-space:nowrap;border:1px solid #c6b993;border-bottom-width:2px;min-width:1.7em;border-radius:5px;text-align:center;background:#fffdf5;padding:0 .42em;margin:2px 1px;color:var(--dark);font:600 .95em/1.56 "Microsoft YaHei",sans-serif}
+code{font: .94em/1.5 Consolas,monospace;color:#773f25;overflow-wrap:anywhere}details{border-bottom:1px dashed #c9bb97;padding:10px 5px}summary{cursor:pointer;font-weight:600;color:var(--pine);padding:.2em}summary::marker{color:var(--verm)}
+details p{padding-inline:1.38em;color:var(--soft)}.line{color:var(--soft);font-size:14px}
+footer{background:var(--dark);color:#f1e6cb;font-size:14px}footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:24px}footer a{color:inherit;white-space:nowrap}footer a:hover{color:white}
+@media(max-width:880px){.layout{display:block;padding-top:24px}nav{position:static;display:grid;gap:0 15px;grid-template-columns:repeat(3,1fr);max-height:none;margin-bottom:32px;padding:0}nav strong{display:none}header .art{opacity:.25;width:58%}header .copy{width:100%}}
+@media(max-width:590px){body{font-size:15px}.row{grid-template-columns:1fr}.card{padding:15px}header .wrap{padding-block:26px}header .art{width:84%;right:-60px;opacity:.18}h1 small{display:block;font-size:15px}nav{grid-template-columns:repeat(2,1fr)}table{font-size:14px}th,td{padding:8px 6px}.keys th{width:31%}.rights th:nth-child(2){width:16%}h2 span{width:26px;height:26px;margin-right:8px;vertical-align:.15em}li{padding:0}.edition{font-size:12px;letter-spacing:.06em}}
+@media print{body{font-size:11pt;background:white}header,footer{color:var(--ink);background:white}header .art,nav,header a,footer a{display:none}.layout{display:block}.wrap{max-width:none;padding-inline:0}header .copy{width:100%}header p,h1 small,.edition{color:inherit}h1{font-size:24pt}h2{font-size:17pt}h2 span,thead th{background:white;color:inherit}h2,h3{break-after:avoid}tr,.card,.note{break-inside:avoid}details>p{display:block}section{margin-bottom:14px;padding-bottom:12px}}
+</style>
+</head>
+<body id="top">
+<header><div class="wrap">
+<svg class="art" viewBox="0 0 480 290" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<circle cx="321" cy="95" r="54" fill="#e7bf74"/>
+<path d="M35 249 Q122 165 153 167 Q200 141 219 119 Q239 100 272 131 Q329 169 347 141 Q415 72 480 106 V290 H0Z" fill="#387568"/>
+<path d="M147 226 Q220 137 292 186 Q330 202 394 129 Q441 95 480 132 V290 H0Z" fill="#285c51"/>
+<path d="M0 290 Q80 243 154 233 T295 216 Q408 222 480 179 V290Z" fill="#0d332e"/>
+<g fill="none" stroke="#c4c78f" stroke-width="1.5">
+<path d="M18 288 Q183 219 336 227 T480 208 M73 290 Q212 232 352 238 T480 222 M130 290 Q238 249 348 250 T480 238 M195 290 Q276 264 372 266 T480 251 M274 290 Q355 276 394 278 T480 267"/>
+<path d="M264 222 L337 283 M328 224 L418 277 M194 230 L232 281"/>
+</g>
+<path fill="#e1d1a8" d="M160 215v-35h86v35z"/><path fill="#132d2a" d="M144 181q42-8 60-34q18 26 58 34l-10 6h-99zM194 193h18v22h-18z"/>
+<path fill="#e2ab5e" d="M170 192h14v12h-14zM222 192h14v12h-14z"/>
+<g fill="none" stroke="#f4dfb3" stroke-linecap="round" stroke-width="2"><path d="M80 124q8-2 14 4q7-9 14-9M112 102q6-1 10 4q3-6 10-6M150 116q7-1 13 4q4-6 11-7"/></g>
+<path d="M480 26Q428 73 358 36M432 53Q391 101 365 98" fill="none" stroke="#0e302c" stroke-width="8" stroke-linecap="round"/>
+<g id="petal" fill="#f19f91"><circle cx="357" cy="38" r="9"/><circle cx="367" cy="31" r="9"/><circle cx="378" cy="38" r="9"/><circle cx="374" cy="49" r="9"/><circle cx="362" cy="49" r="9"/><circle cx="367" cy="41" r="4" fill="#ffdc83"/></g>
+<use href="#petal" x="75" y="13"/><use href="#petal" x="41" y="1"/><use href="#petal" x="15" y="51"/>
+</svg>
+<div class="copy"><div class="edition">0.7.3.2 测试版　·　WINDOWS x64　·　2 至 4 人</div>
+<h1>桃源同游 <small>联机手册</small></h1>
+<p>一起下矿，点个表情打招呼，或在市场上请朋友帮忙浇水。保存退房后，打开 Steam 单机就能继续玩同游角色档。</p>
+<a href="#start">第一次同游</a><a href="#update">升级与备份</a></div>
+</div></header>
+<div class="wrap layout">
+<nav aria-label="手册目录"><strong>查阅手册</strong>
+<a href="#start"><span>01</span>开房与加入</a>
+<a href="#update"><span>02</span>升级与备份</a>
+<a href="#keys"><span>03</span>聊天与快捷键</a>
+<a href="#map"><span>04</span>地图与村民</a>
+<a href="#access"><span>05</span>房主权限</a>
+<a href="#farm"><span>06</span>市场与传物</a>
+<a href="#mirror"><span>07</span>离线与访客箱</a>
+<a href="#mine"><span>08</span>一起下矿</a>
+<a href="#rest"><span>09</span>过夜与离房</a>
+<a href="#network"><span>10</span>网络诊断</a>
+<a href="#faq"><span>11</span>常见问题</a>
+<a href="#notice"><span>12</span>风险与联系</a>
+</nav>
+<main>
+<section id="start"><h2><span>01</span>一个人开房，其他人从标题页加入</h2>
+<p>每人使用自己的 Steam 账号和已安装的《桃源村日志》。本版适配 <b>游戏构建 25930170</b>，房间协议 18。中英文版可以一起玩。语言只影响启动器和联机菜单，原版游戏、玩家名字及聊天内容保持原样。请先让所有人换成同一版联机包。</p><p>Steam 联机、局域网直连和私人中继都需联网验证游戏许可。房主、访客分别登录自己的账号。联机时只发送角色摘要、必要的世界变化与游戏操作，完整存档留在本机。</p>
+<ol>
+<li>完整解压好友包到游戏目录以外的短路径。首次准备独立运行目录，建议预留至少 2.5 GB 空间。</li>
+<li>打开 <code>TaoyuanTogether.exe</code>，点「启动同游」。若没有找到游戏，用「浏览」选择 Steam 安装目录中的 <code>-X-.exe</code>。</li>
+<li>首次启动会询问是否安装访客箱保护。确认后，启动器会在 Steam 游戏目录添加加载器和保护组件。今后直接点 Steam 的「开始游戏」，保护就会随游戏一起加载。首次启动可能稍慢。选「否」可以跳过。</li>
+<li>首次准备需要一些时间。进入标题画面，看到右上方的「F2 桃源同游」就可以开始。</li>
+</ol>
+<div class="row">
+<article class="card"><h3>房主先进入农场</h3>
+<p>读同游档，完成开场，正常保存一次。能自由行动时按 <kbd>F2</kbd>，选「Steam 联机」，点「备份存档并开房」。</p>
+<p>进入「同行」后点「复制房间码」，私下发给朋友。开房备份的是上次已经写入磁盘的进度。</p></article>
+<article class="card"><h3>访客留在标题画面</h3>
+<p>按 <kbd>F2</kbd> 粘贴房间码。首次来访，选「新建 / 续玩」从零开始，或点「导入单机档」选择已有角色。老玩家先核对文件名和日期，再次确认后创建副本。</p>
+<p>访客可在「同行」点「去房主的农场」。若正在矿层，请先离开矿层。下次回到同一座农场会自动读回访客进度。</p></article>
+</div>
+<h3>用过同游，还能从 Steam 直接玩吗？</h3>
+<p>可以。等保存完成，退出游戏，再到 Steam 库中点「开始游戏」。Steam 会启动安装目录中的游戏，原来装在那里的其他模组仍可能加载。</p>
+<p>联机版将清单里的游戏文件复制到独立的 <code>TYCoopRuntime</code>。从同游启动时，BepInEx 在这个副本里加载联机插件。Steam 游戏目录可以单独安装访客箱保护，联机功能只在副本中运行。</p>
+<p class="note caution"><b>访客使用单独的同游角色档。</b> 第一次正常保存退房时会在单机存档目录新增一份角色档。导入旧角色只读来源存档。以后如需双向同步，请从 Steam 读取新增的同游角色档。标题页「补入房主存档」只为本机开房补入缺少的农场。</p>
+</section>
+<section id="update"><h2><span>02</span>从旧版升级，保留已有农场</h2><p><strong>修复旧访客角色在 Steam 读档时因缺少 FarmToolRack0 配套记录而停在加载画面的问题。请先退出游戏并备份同游资料与单机存档。将新版放回原启动器目录，保留 TYCoopRuntime 和「同游位置.txt」。点击「启动同游」更新 Steam 访客箱保护，首次安装请同意提示。进入标题后完全退出，再从 Steam 读原来的同游角色档，正常保存一次。无需重建角色。修复只补齐已绑定角色的农具架记录，不会重发农具，也不能让旧版游戏读取更高版本的存档。</strong></p>
+<ol>
+<li><b>双方先退出游戏和启动器。</b>备份单机档目录 <code>jtnxrzlm</code>，再备份「打开同游目录」中的整份 <code>TaoyuanTogether_Data</code>。</li>
+<li>把新版好友包解压到临时目录。将新版启动器和说明放进原同游文件夹，保留原来的 <code>TYCoopRuntime</code> 和已有的「同游位置.txt」。</li>
+<li>用新版启动器进入标题，确认 F2 下的版本号是 0.7.3.2。房主从原农场最新的同游档开房，重新复制房间码。已有访客应自动续档。</li>
+</ol>
+<p>建议全员使用 0.7.3.2。由 0.6.0 升级的访客先在线返回原农场并保存一次，再使用离线镜像。未绑定过的旧访客会使用独立单机档，程序不会按姓名猜测要写入哪一个旧档。</p>
+<p class="note caution"><b>换电脑也要带齐存档。</b>退出游戏后整体复制或恢复自己的数据目录。单独拷贝一个 <code>.save</code> 可能和个人进度记录不符。请只分享干净的好友包，保留自己的 <code>player.id</code>、运行目录和存档。</p>
+</section>
+<section id="keys"><h2><span>03</span>打字聊天，或点一下发表情</h2>
+<p>按 <kbd>F1</kbd> 输入「今天天气真好啊」，回车发送。自己和同场队友会看到这句话跟着角色移动，约 4 秒后淡出。长句每次显示两行，自动翻页。表情和汉字可以混排，图标会整体换行。正在别的地图或矿室的队友也能读到聊天记录。</p>
+<p>小聊天框收起后，物品栏上方最多显示 4 行预览，约 9 秒后淡出，没有未读提示。按 <kbd>F2</kbd> 打开「聊天」可查记录，或切换本机头顶气泡。</p>
+<table class="keys"><thead><tr><th scope="col">按键</th><th scope="col">用法</th></tr></thead><tbody>
+<tr><th scope="row"><kbd>·</kbd></th><td>按 Esc 下方、数字 1 左边的键，点一个表情直接发出。再按一次或按 Esc 收起。聊天草稿会保留。右侧的句号键仍由游戏使用。</td></tr>
+<tr><th scope="row"><kbd>F1</kbd> / <kbd>T</kbd> / <kbd>回车</kbd></th><td>自由行动时打开物品栏上方的小聊天框。主回车和小键盘回车均可。点「表情」从 30 种游戏表情中选择，可以和文字混发。</td></tr>
+<tr><th scope="row"><kbd>回车</kbd> / <kbd>Esc</kbd></th><td>回车发送。输入法正在选词时先确认候选。Esc 收起聊天，草稿保留。</td></tr>
+<tr><th scope="row"><kbd>↑</kbd> <kbd>↓</kbd></th><td>找回自己最近发过的 20 句话。回到末尾可恢复输入前的草稿。</td></tr>
+<tr><th scope="row">滚轮 / <kbd>PgUp</kbd> <kbd>PgDn</kbd></th><td>翻阅本次进房后的记录，每条最多 120 字，最多保留 100 条。离房清空。</td></tr>
+<tr><th scope="row"><kbd>F2</kbd></th><td>打开或收起同游面板。快捷喊话在 F1 小聊天框的「喊话」里。点「准备睡觉吗？」只会发一句话，正式表决在「同行」。</td></tr>
+<tr><th scope="row"><kbd>M</kbd> / <kbd>F3</kbd></th><td>M 是原版舆图默认键。F3 标记位置，标记持续 12 秒。矿内标记限同一房间。</td></tr>
+<tr><th scope="row"><kbd>G</kbd> / <kbd>F5</kbd></th><td>自由行动时靠近物品或箱子按 G。原版背包内 G 仍由游戏处理。按 F5 只能在自家住宅室内打开私人访客箱。</td></tr>
+</tbody></table>
+<p class="note">如果某键已在游戏中改绑，以游戏设置为准。旧版 F8 面板、F6 标记仍可用。F7 和 F9 不再绑定。地面物品和箱子离得很近时，访客可到「农事与权限」手动选择操作。</p><p>F2 → 聊天可分别开关聊天预览、交易提醒和头顶气泡。交易提醒只给买卖双方看，关闭提醒不影响成交或领取。表情使用游戏原生动画。</p><p>Esc 可以收起同游窗口。自由行动时按 Esc 打开游戏菜单，其他人仍可操作。访客开菜单时农场时间仍跟随房主。</p>
+</section>
+<section id="map"><h2><span>04</span>看队友在哪，也看任务要去哪</h2>
+<p><b>找队友。</b>打开舆图，在原版支持实时坐标的地图上看队友位置。室内成员标在相应建筑，矿区成员标在矿口。头像重合时会让开，名字旁边显示地点。进矿后可在矿区地图确认具体房间。</p>
+<p><b>减少遮挡。</b>F2 → 同行可以开关小地图。进「网络诊断」可关掉大地图头像，留下姓名和地点。小地图用颜色区分玩家，离得较远时显示方向。</p>
+<p><b>找村民。</b>F2 → 任务 → 详情可以看房主分享的目标、地点、时辰和天气条件。任务地点与村民此刻所在的地方有可能不同。房主可停止分享追踪信息。</p>
+<p>村民的位置和活动跟随房主。有人在对话时，村民会等最后一位交谈者结束再走。交谈、送礼、接取、交付和奖励由每人自己完成。接单市场只计算接单人实际完成的地格。玩家之间的结婚功能已移除，原版村民婚恋保留。</p>
+</section>
+<section id="access"><h2><span>05</span>房主逐人设置 12 项权限</h2><p><strong>从「农事与权限」左上方的列表选玩家名，改动立即生效。「新访客默认」只影响后续加入的访客。清理、采收所得直接进干活者背包。地面拾取只控制按 G 捡物品。</strong></p>
+<p>F2 → 农事与权限。房间里还没有访客时也能设「新访客默认」。它只影响后来加入、未被单独设置的访客。点名字立即调整个人权限，无需重连，点「用新访客设置」即可沿用预设。当前房间内重连保留，关房后重置。访客在同一页能查看自己的权限。</p><p>房主在「同行」点队友旁的「进度」，可查看角色来源、技能、经验、菜谱、剧情片段、图鉴和背包格数。点「刷新」更新这些数字，或转到这位队友的权限设置。</p>
+<table class="rights"><thead><tr><th scope="col">权限</th><th scope="col">默认</th><th scope="col">允许的操作</th></tr></thead><tbody>
+<tr><th scope="row">耕种与浇水</th><td class="on">开放</td><td>锄地、施肥、播种、浇水。使用操作者的种子、肥料和水。</td></tr>
+<tr><th scope="row">采收</th><td class="on">开放</td><td>用自己的采收工具收获农作物。地上物品拾取单独授权。</td></tr>
+<tr><th scope="row">清草、枯木与碎石</th><td class="on">开放</td><td>干活的人直接获得掉落。成树留给房主。</td></tr>
+<tr><th scope="row">铲地与铲苗</th><td class="off">关闭</td><td>用自己的铲子铲平已翻的地或铲掉作物。会影响农场，请按需开放。</td></tr>
+<tr><th scope="row">拾取地上物品</th><td class="off">关闭</td><td>同场能看见房主的掉落。开放后可拿普通物品，特殊物品由房主处理。</td></tr>
+<tr><th scope="row">放置家具</th><td class="off">关闭</td><td>用访客自己的普通家具，在同一农场或同一级住宅摆放。</td></tr>
+<tr><th scope="row">传物与市场</th><td class="on">开放</td><td>传物双方都需获准并靠近。市场允许发布、接单和领奖，接单人还需对应的农事权限。</td></tr>
+<tr><th scope="row">查看箱子</th><td class="off">关闭</td><td>查看房主的公共箱。关闭查看时，存入和取出一并关闭。</td></tr>
+<tr><th scope="row">存入箱子</th><td class="off">关闭</td><td>把普通物品放进公共箱。开启此项会同时开启查看。</td></tr>
+<tr><th scope="row">从箱子取物</th><td class="off">关闭</td><td>取出公共箱中的普通物品。开启此项会同时开启查看。</td></tr>
+<tr><th scope="row">特殊物品</th><td class="off">关闭</td><td>允许这位访客取出和使用镜像带回的特殊物品。结局相关物品另外控制。</td></tr>
+<tr><th scope="row">结局剧情与道具</th><td class="off">关闭</td><td>开放已适配的结局道具、剧情及火之洞首领入口。只在需要时开启。</td></tr>
+<tr><th scope="row">共同采矿与开门</th><td class="on">开放</td><td>允许采普通矿点、用自己的耀石开普通门。首领门和战斗按个人进度。</td></tr>
+</tbody></table>
+<p class="note"><b>只想让朋友帮忙收菜？</b>保留「采收」。如果还想让朋友把收获放进公共箱，打开「存入箱子」，保留「从箱子取物」为关闭。无需开放特殊物品或结局。</p>
+</section>
+<section id="farm"><h2><span>06</span>农事委托、以物易物与传物</h2>
+<h3>请一个人来帮忙</h3>
+<ol class="steps"><li>房主和获准的访客都能发单。F2 → 市场 → 农事委托 → 发布委托。在同一页选翻土、播种、浇水或采收和 4、8、16、32 或 64 格，再从背包一格里选最多 20 个普通物品作为奖励。确认后会先扣下奖励。任务、剧情、结局、婚恋、关键道具和未列入清单的物品都不能用作奖励。</li>
+<li>接单人需要拥有对应农事权限。发布人可以在工作完成前撤回接单。</li>
+<li>在「全部」接单。一单一人，每人同时最多接一单，不能接自己的单。在房主的农场实际完成操作才计数，同一格只算一次。</li>
+<li>完成后到「我接的」领取。背包满时先腾出空间再领。房主在农场收付奖励会另存农场，下一次读最新的同游档。若误读早于市场结算的档位，市场会暂停，改读新档后即可继续。</li></ol>
+<p class="note"><b>有人接了单却一直没动？</b> 在「我发布的」选择「撤回接单」。本单进度清零，其他人可以接手。原接单人需等发布者「解除限制」。接单人也可以自行放弃。无人接的单可撤单退款。完成后的奖励只能由接单人领取。</p>
+<h3>以物易物</h3><p>打开「市场 → 以物易物 → 新挂牌」。房主和获准交易的访客每人都能同时挂三单，四人合计最多十二单。从背包选要给出的物品，再从目录选想换回的物品。设置每份数量、总份数和每人限购，默认不限。确认后扣下全部货物。同类物品可能从背包多格扣取。</p><p>买家可用加减键选择份数，也能点数字输入或点「最多」。买家只能改本次份数。每条挂牌按人限购，重连不重置，售完自动下架。成交后双方都要点「市场 → 以物易物 → 待领取 → 收进背包」。买家领换得的物品，卖家领货款和下架余货。多种物品可点「全部收取」。双方都要有背包空格才能交易，满包时别人也无法给你传物。腾出一格后自动恢复。已经成交的货物、奖励和退款保留到能领时，不会转寄。待核对的交易会保留到当事人回房。</p><p class="note">普通木材、石料和常用矿石可用于合作。贡献券、稀有材料（如猫毛、小牛角、野猪乳牙）、关键道具、结局道具、活动物品、DLC 和其他特殊物品禁止在玩家间转交。即使房主开放拾取和箱子权限，也不能通过掉落、共享箱、传物、农事奖励或以物易物转交这些物品。</p><p>只允许目录中的普通物品和常规制作成品。交换双方的物品都要检查。关键、剧情、活动、DLC、特殊物品和带独立数据的物品均不能交换。例如，卖家每份给 2 个木箱、收 1 份石料，共挂 4 份，每人限购 1 份。挂牌扣下 8 个木箱，每位买家最多用 1 份石料换走 2 个木箱。</p>
+<h3>农田看起来不对</h3>
+<p>访客到农场后等「农田已同步」，就能按权限翻土、施肥、播种、浇水和采收。房主可以在矿里、村里或家里。种子、肥料和水由操作的人消耗，收成也交给操作的人。房主换图时若提示同步，请等几秒再试。清理石头、杂草和摆放家具仍需房主同场。同一格由房主判定最新状态。需要施肥时，先翻土、再施肥，最后播种。混色种子以房主实际长出的花色为准。若还有差异，访客在「农事与权限」点「重新同步农田」。</p>
+<h3>地上物品和家具</h3>
+<p>房主与访客在同一场景时，访客可以看到房主地面上的掉落。数量很多时，优先显示离每位访客最近的 512 份。获得权限后靠近普通物品按 <kbd>G</kbd>。带独立数据或需要房主处理的物品仍会受到限制。</p>
+<p>摆放时，选中背包里的普通家具，像平时一样选择位置。请与房主待在同一农场或同级住宅。建筑、地面、栏杆、床、生产设施和拆除等操作留给房主。</p>
+<h3>把东西给队友</h3>
+<ol><li>两人在同一场景，距离不超过 4 格。在矿洞里还需在同一房间。</li>
+<li>按 F2 → 传物，选收件人、背包格和数量。确认前看清名字与物品。一次最多 20 份，灰色格不能传。</li>
+<li>房主收发物品、访客往公共箱存入或取出物品，都会另存同游进度。下次请读这座农场最新的同游档。读取交接前的旧档时，公共箱只可查看，传物和市场结算也会暂停。</li>
+<li>对方点「确认收下」后才扣物品。若背包已满，先腾出空位再确认。等双方看到交接结果再切图或退出。</li></ol>
+<p class="note">想存放在房主的农场，靠近木箱、竹编箱或高级木箱按 G。想带到自己的离线镜像，用下一节的私人访客箱。两种箱子的内容分开保存。</p>
+</section>
+<section id="mirror"><h2><span>07</span>房主不在线，也能继续玩</h2>
+<p>先在线加入并保存一次，回到标题后按 <kbd>F2</kbd> → 离线访客镜像，选择对应的农场，点「离线进入」。同一已验证的 Steam 账号可以在 Steam 离线模式继续玩，联网时会再核验。离开镜像时用 <kbd>F2</kbd> 保存并返回标题。</p>
+<p>第一次离线从已经保存的访客进度开始。开始建设自己的离线世界后，它会单独保留。下次重联继续使用房主的世界，房主的农田、房屋和剧情不会被访客的离线进度覆盖。</p>
+<table><thead><tr><th scope="col">进度</th><th scope="col">同一个访客回到同一座农场时</th></tr></thead><tbody>
+<tr><th scope="row">普通背包和访客箱</th><td>在线、离线双向保留。已消耗的物品会反映在下次读档。箱子每位访客独享，换一座农场会分开建档。</td></tr>
+<tr><th scope="row">食谱和图谱</th><td>访客可自己学菜谱、制作图谱和建筑图谱。房主已学的，访客也能学。成功学会后，同一角色在这座农场的联机和离线进度相通。其他玩家仍要自己学习。学会建筑图谱不会获得改建房主农场的权限。</td></tr>
+<tr><th scope="row">跳过小游戏</th><td>联机时烹饪、七巧板和采药按房主的原版设置执行。退出后继续用自己的设置。钓鱼保持原样。</td></tr>
+<tr><th scope="row">村民记忆</th><td>保留好感、已知生日、赠礼记录和部分对话进度。同一天的两份即时存档之间切换，已经送过礼的村民当天不能再收礼。当天的行动路线仍跟随所在世界。</td></tr>
+<tr><th scope="row">特殊物品与结局</th><td>从镜像带回的特殊物品先放在私人箱内。火凰蛋、火凰宝宝、火凰灵羽使用单独的「结局剧情与道具」权限。撤权后相关操作会再次受限。</td></tr>
+<tr><th scope="row">个人和世界</th><td>可以携带的装备、Q 栏物品跟随个人。地形、建筑、任务、婚约、日期和结局仍在各自世界。任务绑定物、婚恋物品、坐骑、动物、DLC 和依赖原世界数据的物品不随背包切换。</td></tr>
+</tbody></table>
+<h3>访客的箱子</h3>
+<p>家门口的农具架右边有一只蓝灰色木箱。联机和离线镜像里，走近按 G 可打开自己的 50 格，走远会自动关箱。房主和访客看到同一只箱子，只有自己能看到里面的东西。住宅室内也可以按 F5。每个角色只收一封指路信，随时可用，无需领取或放置。房主的物品随农场存档，访客与这座农场的离线镜像共用私人收纳。旧版超出 50 格的部分只可取出。</p>
+<h3>Steam 访客箱保护</h3><p>访客箱可以正常存取，清空后也不能收回或搬走。箱号只用于识别这只箱子。普通高级木箱即使外观一样，也可以照常移动。保护组件不会开启联机、改写存档或更改 Steam 启动选项。</p><p>保护组件会新增 TaoyuanChestGuard 文件夹、winhttp.dll 和 doorstop_config.ini。若已有同名文件或冲突的加载器，启动器会跳过安装并提示。请保留原有的 TYCoopRuntime 和 TaoyuanTogether_Data，方便核对箱子的归属。更换目录后请重新运行一次启动器。</p><p>卸载时先退出游戏，打开启动器的「箱子保护」，按提示移除。箱子和存档都会保留。安装目录与同游目录在不同盘时，已停用的组件文件夹可能会留在原处。游戏更新后请确认版本兼容，保护未生效时请勿拆箱重放。</p>
+<h3>直接从 Steam 启动</h3><p>直接从 Steam 启动时，访客请读独立的同游角色档。把它导入另一座农场时，原农场的访客箱和箱内物品留在原档。首次成功同步会尝试在农具架右边放一只带编号的原生高级木箱，走近使用游戏的打开键（默认 E）。屋外位置不安全时会找住宅内的空位，两处都不合适就等下次保存。旧档已关联的箱子仍在原处。安装保护后，已绑定的访客箱只能存取，不能移动或拆除。F5 仅在同游里可用。</p>
+<p>单机取放后按原版方式存档，再退出游戏并用同游重返这座农场。普通物品按最后一次保存的数量同步，已经用掉的物品不会再加回来。</p>
+<p><b>背包跟着装备升级。</b> 基础 20 格，布包 30 格、包袱 40 格、行囊 50 格。单机可用背包格不够时，普通物品优先转入赠箱。单机箱里带独立数据或受限制的物品保留原位，联机中的受限物品留在同游侧。旧箱超出的物品和待授权物品可以暂存，数量单独显示。暂存位只能取出。</p>
+<p class="note caution">访客箱归这座农场的本人独享。请保留原同游目录及身份文件，避免多人使用同一档或同时启动两个客户端修改同一个单机角色。</p>
+</section>
+<section id="mine"><h2><span>08</span>矿区看层数，也看房间</h2>
+<p>房主先到矿口，按 F2 打开「同行」，选「组队下矿」和已开放的空闲矿层。队员在安全地点按 F2 确认后一起传送。房主可以带已同意的人先走。请先完成盛武强和楚有风的矿口引导。访客可以跟房主深入尚未解锁的楼层，自己的剧情与洞口保持原样。需要开放共同采矿，火之洞还需开放结局权限。</p>
+<p>出发人数决定整层血量。两人、三人、四人的首领血量分别为原来的 1.75、3、4 倍，小怪为 1.6、2.2、2.8 倍，四舍五入。队员分开探索或掉线都不会重置血量。断线的访客重连后回到农场，等待这趟探险结束才能参加下一队。全员离层后重新生成。只有同一矿室能共同攻击。小怪给当场参战的每人一份私人掉落，入包后仍按交易限制处理。首领奖励和剧情只归房主。</p>
+<p>队员临时借用房主出发时的武器和护甲。优先使用房主选中的武器，否则取背包中第一把可用武器。第一格对应快捷键 1。选中后可直接使用借来的武器攻击。原物品保留在第一格。借用武器时，这一格不参与交换，整包整理和整行切换暂时停用，其他格子仍可用。借来的装备不会写入存档，也不能交易。离洞或结束联机会恢复。房主没有可用装备的部位保留自己的装备。</p>
+<p>在 F2 → 农事与权限查看矿区说明。矿内小地图用色点标出同伴，展开后可看头像。</p>
+<div class="row">
+<article class="card"><h3>全队共用</h3><p>五层矿区分别使用同一套布局。只要该层还有人，后来者会进入相同布局。全员离开后再进会重新生成。</p><p>普通矿点由实际采矿者结算。普通门由一人消耗一枚自己的耀石，开门后队友无需再付。</p></article>
+<article class="card"><h3>个人进度</h3><p>钥匙来源、神像和普通宝箱由各人处理。火之洞首领门及进门时都要有结局权限。撤权后可以原路退出。</p><p>只有同一矿室能看到队友的动作、位置标记与房主掉落。跨房间无法传物。</p></article>
+</div>
+<p class="note"><b>访客在矿内保存后可以继续探索。</b>写入存档时按离洞处理。下次读档回到农场，每枚剩余临时耀石换成 1 份石料。临时耀石不能放进访客箱。</p>
+</section>
+<section id="rest"><h2><span>09</span>一起过夜，次日在家醒来</h2>
+<h3>大家都准备好了</h3>
+<p>在「同行」点「准备睡觉」，全员准备后会实际结束当天，进入各自的夜间结算，次日在家醒来。结算前可点「取消准备」。房间里只有你时，点「睡到明早」。</p>
+<h3>房主需要推进日期</h3>
+<p>房主也能在「农事与权限」点「强制全员过夜」，再点「确认全员过夜」，跳过投票。两种方式都会等待剧情、交易与切图结束，并先保存访客进度。若提示有人无法保存，先处理提示再发起。</p>
+<h3>结束这次游玩</h3>
+<ol>
+<li>先完成所有传物、拾取和箱子存取，等双方都看见结果。</li>
+<li>房主回到农场，在「同行」点「保存为新存档」，记住下次要读的最新档。</li>
+<li>访客点「离开房间」，再点「保存并返回标题」。房主最后关闭房间。<b>关房不会替房主保存农场。</b></li>
+</ol>
+<p>能自由活动时，在线访客约每两分钟自动保存一次，离线镜像约每 45 秒一次。发生交接、过夜、离房时会另外保存，普通自动保存会尽量避开移动和关键操作。离开前仍建议确认保存成功。</p>
+<h3>退房后，在自己的单机档继续</h3>
+<p>离开房间或离开镜像时，模组调用游戏的桌案存档功能，记录当天进度。可携带的物品、技能与经验、食谱和制作配方、好感与部分对话记录会更新到独立的同游角色档。房主的地形、日期、任务、公共箱与结局不会写入你的世界。</p>
+<p class="note">请离或关房时，游戏在本机短暂等待切图等操作结束。若仍无法安全保存，使用最近一次成功记录。强制结束进程、断电或磁盘故障可能丢失上次成功保存之后的操作。</p>
+<p>再次写入同游角色档前，会在对应访客目录保留上一份 <code>home.previous</code>。如果单机和做客两边都变动，或物品放不下，会保留两份记录并停止自动覆盖。不要同时在原版和同游修改同一份档，也不要手动拼接不同日期的进度文件。</p>
+</section>
+<section id="network"><h2><span>10</span>分清网络延迟、切图与存档停顿</h2>
+<p>进 F2 → 同行 → 网络诊断。先在同一场景站一会儿，再一起走动。记下发生卡顿的时间，比较卡顿前后同一位队友的读数。</p>
+<table><thead><tr><th scope="col">看哪里</th><th scope="col">怎么判断</th></tr></thead><tbody>
+<tr><th scope="row">往返与波动</th><td>往返包含来回传输以及等待两端游戏处理的时间。波动反映几次读数的变化。单次最高值不能代表持续延迟。</td></tr>
+<tr><th scope="row">排队与帧间隔</th><td>直连和私人中继可看到两端等待处理的时间。若它与帧间隔同时变大，先看哪台电脑正在切图、存盘或大量加载。Steam 路径的读数也包含游戏处理时间。</td></tr>
+<tr><th scope="row">载入峰值与上次保存</th><td>刚进房、换地图和存档时可能短暂停顿。观察「与保存重叠的往返峰值」。在同场停止操作一会儿再比较。</td></tr>
+<tr><th scope="row">农田与快照</th><td>「累计」为最近一次完整农田同步分批工作的主线程累计耗时，「最慢批次」是其中最重的一批。跳过过期的位置快照可让新位置更快送达。物品交接采用单独的确认流程。</td></tr>
+<tr><th scope="row">头像资料</th><td>首次公布外观或外观变动时发送。正常反复打开舆图不会不断发送头像。可以在此页切换头像显示，比较本机体验。</td></tr>
+</tbody></table>
+<h3>进房时游戏突然退出</h3>
+<p>先记下退出时间和发生在哪一端。若桌面上的其他程序同时卡顿，可在 Windows 任务管理器的「性能 → 内存」中看「已提交」的两个数值。如果前一个数已接近上限，先保存手头的工作，等内存压力降低后再进房。排查时保留同一时刻的游戏日志和 Windows 应用程序错误记录，区分加载异常和网络中断。</p>
+<h3>连接方式</h3>
+<ul>
+<li><b>Steam 联机</b>　使用不同账号在线验证游戏许可，由房主在「同行」复制房间码。</li>
+<li><b>局域网直连</b>　用于已有互通网络。默认 TCP 27631，选择队友可达的本机地址。<code>127.0.0.1</code> 仅限同一台电脑。</li>
+<li><b>私人中继</b>　需单独部署。服务的 <code>TYG1</code> 接入码只给房主。房主开房后把 <code>TY1R</code> 房间码私发给访客。源码包内有中继说明。</li>
+</ul>
+<p>每次重新开房都要换新码。反馈问题时记录双方版本、场景、动作和诊断数值，遮住个人路径、玩家标识、房间码和接入码。</p>
+</section>
+<section id="faq"><h2><span>11</span>常见问题</h2>
+<details open><summary>按 F2 没反应，或者看不到鼠标</summary><p>确认用同游启动器进入，并等到标题右上角出现同游提示。点击回到游戏后再开面板。可试试旧快捷键 F8。标题和游戏内均在面板最上层绘制光标。若标题没提示，退出后核对游戏构建和 <code>TYCoopRuntime\BepInEx\LogOutput.log</code>。</p></details>
+<details open><summary>输入时偶尔按回车没发出去</summary><p>中文候选尚在选择或刚确认时，回车会先交给输入法。选词完成后再按一次回车。连续发言过快时请稍等，草稿会保留。</p></details>
+<details open><summary>「·」在哪里，能换成别的按键吗</summary><p>它在数字 1 左边，英文键盘常标为反引号和波浪号。若游戏设置已把这个键分给其他功能，可按 F1 后点「表情」。写字时「·」不会抢走输入焦点。</p></details>
+<details open><summary>为什么单机档看起来还是昨天</summary><p>先看退房时的保存提示。从 Steam 读新增的同游角色档，留意存档日期与保存时间。原先用来导入的单机档不会自动更新。同游角色档仍用自己的世界日期。原版另存到其他档位时，绑定不会自动改到新文件。</p></details>
+<details open><summary>游戏许可验证没有通过</summary><p>首次来访和联网时需要进入自己的 Steam 账号并拥有游戏许可。旧版不能混用，离线访客镜像也要用此前验证过的账号和同一台电脑。若提示组件缺失，请打开 Steam 库，选择游戏属性 → 已安装文件 → 验证游戏文件的完整性。</p><p><a href="https://www.huxiu.com/article/4837581.html" rel="noreferrer noopener" target="_blank">读团队故事</a>　·　<a href="https://store.steampowered.com/app/2678830/" rel="noreferrer noopener" target="_blank">前往 Steam 商店</a>。</p><p class="line">提示页的「约 4 万名玩家」按 2026 年 2 月团队访谈所述销量估算。创业贷款和房产抵押分别由竹炭和波波办理。<a href="https://zhongchou.modian.com/item/130067.html" rel="noreferrer noopener" target="_blank">摩点众筹记录</a>显示筹得 139,080.54 元。全球趋势依据 <a href="https://static1.squarespace.com/static/67d1ee92ed73e92f1afa9d1a/t/692654c1ba45eb5baa7920f3/1764119745821/2025_Newzoo_Free_Global_Games_Market_Report.pdf#page=14" rel="noreferrer noopener" target="_blank">Newzoo 2025 年全球游戏市场报告</a>对付费玩家数量的估计。</p></details>
+<details open><summary>能看到物品却捡不起来</summary><p>先确认与房主在同场，矿区还要在同一房间。靠近目标，看提示是「仅可见」还是「房主专用」。前者请房主开放拾取，后者仍由房主处理。再确认背包有空间。</p></details>
+<details open><summary>朋友在线，但看不到对方人物</summary><p>查看舆图上的姓名、地图与矿室。不同地图、不同矿室不会在身边绘制队友。若正在剧情、对话或切图，请在双方都能走动后再确认。</p></details>
+<details open><summary>离线镜像里学了菜，朋友为什么没学会</summary><p>食谱按个人保存。只有同一位访客在这座农场的在线角色与离线角色共用学习结果。拿到食谱书后还要成功完成原版学习。</p></details>
+<details open><summary>提示访客记录不匹配</summary><p>先退出游戏，保留当前数据目录。检查启动器是否指向原来的同游位置、是否使用原来的玩家身份和同一座农场。需要恢复时使用同一时间点的整套备份，避免把不同批次的文件拼在一起。</p></details>
+<p class="line">本测试版供熟悉的朋友共同游玩。房主授权适用于正常客户端，离线角色保存在各自电脑。重要农场请定期保留完整备份。</p>
+</section>
+<section id="notice"><h2><span>12</span>测试版说明与免责声明</h2><h3>请先备份，再进房</h3><p>这是为《桃源村日志》制作的非官方联机模组。请使用与模组匹配的正版 Steam 游戏。这款启动器由 AI 编写。作者和朋友们一起试玩，每轮都根据实际遇到的问题反复修改。人工测试时间有限，我们也用 AI 辅助做了多轮房主和访客双端测试。</p>
+<p>0.7 系列累计执行了上千次自动检查，涉及物品交接、背包升级、访客箱、退房保存、过夜和跨地图同步。其中包含重复验证和基础检查，每次只核对一个具体结果。多人长时间游玩、不同网络环境与其他模组的组合仍可能出现问题。我们已尽力修复发现并能复现的问题，也会继续更新。</p>
+<h3>存档与风险</h3><ul><li>在 Steam 里使用访客箱保护需要安装加载器。首次安装前会单独提示。游戏更新、移动同游资料或与其他模组冲突可能导致保护失效。退出游戏后可在启动器的「箱子保护」中卸载。</li><li>第一次体验建议用测试档。升级或联机前，请退出游戏，备份整个单机存档目录 jtnxrzlm 和自己的 TaoyuanTogether_Data，分别保存。不要把身份文件或整个数据目录发给其他人。</li><li>访客导入时会创建独立的同游角色副本。正常退房会更新副本。房主关闭房间前，请先确认农场已保存。等所有保存完成后再退出。不要在 Steam 单机和同游中同时读写同一份档。</li><li>程序崩溃、网络中断、磁盘空间不足、强行退出、版本差异和模组冲突都可能导致进度回退、物品丢失或存档损坏。发现异常请停止写入，保留现场文件和最近一份完整备份，避免反复覆盖。</li></ul><h3>责任范围</h3><p>本测试版按现状提供，无法保证在所有设备和游戏版本上都能正常工作，也无法保证找回丢失的进度。在适用法律允许的范围内，作者及参与测试的朋友不承担因使用本模组造成的存档损坏、数据丢失或其他损失的赔偿责任。此说明不影响依法不能排除或限制的权利和责任。</p>
+<h3>反馈与更新</h3><p>如遇问题，请说明模组版本、你是房主还是访客、所在地图、操作步骤和大致时间。可附已遮住个人路径和账号信息的日志片段。请勿发送密码、身份文件、房间码或中继接入码。</p>
+<p class="note">联系作者　<b>luomou12138@Gmail.com</b></p></section>
+</main></div><footer><div class="wrap"><span>桃源同游　0.7.3.2　·　构建 25930170　·　协议 18</span><a href="#top">回到开头 ↑</a></div></footer>
+</body></html>

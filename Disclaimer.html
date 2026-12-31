@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>桃源同游 0.7.3.2 · Disclaimer</title>
+<style>
+:root{--paper:#faf6ea;--ink:#223f38;--soft:#53645e;--pine:#155545;--dark:#153f38;--verm:#973a2c;--gilt:#cba05e;--line:#d9cfb4;--milk:#fffcf3;--mist:#e7efe2;--serif:"Songti SC","STSong","SimSun",serif}
+*{box-sizing:border-box}html{scroll-padding-top:1.6rem}body{margin:0;background:var(--paper);font:16px/1.8 "Microsoft YaHei",system-ui,sans-serif;color:var(--ink);overflow-wrap:anywhere}
+a{color:var(--pine);text-decoration-thickness:1px;text-underline-offset:.25em}a:hover{text-decoration:underline;color:var(--verm)}
+a:focus-visible,summary:focus-visible{outline:3px solid #ba641d;outline-offset:3px}
+.wrap{margin:auto;max-width:1150px;padding-inline:clamp(18px,4.6vw,56px)}
+header{background:var(--dark);color:#fff8e2;position:relative;overflow:hidden;border-bottom:4px solid var(--gilt)}
+header .wrap{position:relative;padding-top:36px;padding-bottom:42px}header .copy{width:min(710px,79%);position:relative;z-index:1}
+.edition{letter-spacing:.18em;font-size:13px;color:#ecdaae}h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.34;text-wrap:balance}
+h1{font-size:clamp(38px,5.6vw,72px);margin:.13em 0 .19em;letter-spacing:.07em}
+h1 small{font:500 17px/1.6 "Microsoft YaHei",sans-serif;letter-spacing:.08em;white-space:nowrap;color:#e9d8ae}
+header p{max-width:590px;margin:8px 0 24px;font-size:17px;color:#f4efdc}
+header .art{position:absolute;bottom:0;right:-16px;width:44%;max-height:100%;opacity:.88}
+header a{background:#f4e2b8;color:var(--dark);text-decoration:none;display:inline-block;padding:7px 18px;border-radius:5px;font-weight:bold;margin:4px 8px 0 0}header a+ a{background:none;color:#fff7df;border:1px solid #b8c8b7;padding:6px 17px}header a:hover{background:#fff7df;color:var(--dark)}
+.layout{display:grid;grid-template-columns:178px minmax(0,1fr);gap:clamp(28px,5vw,68px);padding-top:38px}
+nav{align-self:start;position:sticky;top:24px;max-height:90vh;overflow:auto;padding-right:8px}
+nav strong{display:block;font-size:13px;letter-spacing:.18em;color:var(--soft);border-bottom:2px solid var(--gilt);padding:0 0 10px}
+nav a{display:block;padding:8px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:15px}
+nav span{color:var(--verm);font-size:13px;font-variant-numeric:tabular-nums;padding-right:8px}
+main{min-width:0}section{padding:0 0 30px;margin:0 0 34px;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(24px,3.4vw,34px);margin:0 0 .5em;color:var(--dark)}
+h2 span{display:inline-grid;place-items:center;font:600 14px/1.1 "Microsoft YaHei",sans-serif;vertical-align:.24em;margin-right:.9em;width:32px;height:32px;border:1px solid var(--verm);box-shadow:inset 0 0 0 2px var(--paper);background:var(--verm);color:white;border-radius:4px}
+h3{font-size:21px;margin:1.05em 0 .35em;color:var(--pine)}p{margin:.45em 0 .85em}b,strong{color:var(--dark)}
+ul,ol{padding-left:1.45rem;margin:6px 0 14px}li{padding-left:.16rem}li+li{margin-top:6px}li::marker{color:var(--verm);font-weight:700}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0}
+.card{padding:20px;background:var(--milk);border:1px solid var(--line);border-top:3px solid var(--pine);border-radius:8px}
+.card:nth-child(2){border-top-color:var(--verm)}.card h3{margin-top:0}.card>:last-child{margin-bottom:0}
+.note{margin:16px 0 8px;padding:13px 18px;border-left:4px solid var(--pine);background:var(--mist);border-radius:0 5px 5px 0}.note.caution{background:#f9e9d9;border-color:var(--verm)}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:15px;background:var(--milk)}
+th,td{text-align:left;padding:.7em .9em;border:1px solid var(--line);vertical-align:top}
+thead th{background:#24574a;color:#fff8e2;border-color:#456d60}tbody th{font-weight:600;color:var(--dark)}tr:nth-child(even){background:#f6f1e2}
+.rights th:nth-child(1){width:26%}.rights th:nth-child(2){width:14%}.rights td:nth-child(2){white-space:nowrap;font-size:14px}
+.on{color:var(--pine);font-weight:650}.off{color:var(--verm)}
+.keys th{width:26%}kbd{display:inline-block;white-space:nowrap;border:1px solid #c6b993;border-bottom-width:2px;min-width:1.7em;border-radius:5px;text-align:center;background:#fffdf5;padding:0 .42em;margin:2px 1px;color:var(--dark);font:600 .95em/1.56 "Microsoft YaHei",sans-serif}
+code{font: .94em/1.5 Consolas,monospace;color:#773f25;overflow-wrap:anywhere}details{border-bottom:1px dashed #c9bb97;padding:10px 5px}summary{cursor:pointer;font-weight:600;color:var(--pine);padding:.2em}summary::marker{color:var(--verm)}
+details p{padding-inline:1.38em;color:var(--soft)}.line{color:var(--soft);font-size:14px}
+footer{background:var(--dark);color:#f1e6cb;font-size:14px}footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:24px}footer a{color:inherit;white-space:nowrap}footer a:hover{color:white}
+@media(max-width:880px){.layout{display:block;padding-top:24px}nav{position:static;display:grid;gap:0 15px;grid-template-columns:repeat(3,1fr);max-height:none;margin-bottom:32px;padding:0}nav strong{display:none}header .art{opacity:.25;width:58%}header .copy{width:100%}}
+@media(max-width:590px){body{font-size:15px}.row{grid-template-columns:1fr}.card{padding:15px}header .wrap{padding-block:26px}header .art{width:84%;right:-60px;opacity:.18}h1 small{display:block;font-size:15px}nav{grid-template-columns:repeat(2,1fr)}table{font-size:14px}th,td{padding:8px 6px}.keys th{width:31%}.rights th:nth-child(2){width:16%}h2 span{width:26px;height:26px;margin-right:8px;vertical-align:.15em}li{padding:0}.edition{font-size:12px;letter-spacing:.06em}}
+@media print{body{font-size:11pt;background:white}header,footer{color:var(--ink);background:white}header .art,nav,header a,footer a{display:none}.layout{display:block}.wrap{max-width:none;padding-inline:0}header .copy{width:100%}header p,h1 small,.edition{color:inherit}h1{font-size:24pt}h2{font-size:17pt}h2 span,thead th{background:white;color:inherit}h2,h3{break-after:avoid}tr,.card,.note{break-inside:avoid}details>p{display:block}section{margin-bottom:14px;padding-bottom:12px}}
+
+:lang(en){--serif:Georgia,"Times New Roman",serif}body:lang(en){font-family:"Segoe UI",system-ui,sans-serif;line-height:1.63}
+:lang(en) h1{font-size:clamp(34px,5vw,60px);letter-spacing:-.018em}
+:lang(en) nav a{font-size:14px}:lang(en) h2{font-size:clamp(23px,3vw,32px)}
+:lang(en) th{white-space:normal}:lang(en) td{vertical-align:top}:lang(en) td:first-child{white-space:normal;min-width:6rem}
+.en-text{font:16px/1.65 "Segoe UI",system-ui,sans-serif}
+a:focus-visible{outline:3px solid #c28d3f;outline-offset:4px}
+@media(max-width:680px){.en-text{font-size:15px}:lang(en) table{font-size:14px}:lang(en) th,:lang(en) td{padding:8px 6px}:lang(en) td:first-child{min-width:4.5rem}}
+</style>
+</head>
+<body id="top">
+<header><div class="wrap">
+<svg class="art" viewBox="0 0 480 290" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<circle cx="321" cy="95" r="54" fill="#e7bf74"/>
+<path d="M35 249 Q122 165 153 167 Q200 141 219 119 Q239 100 272 131 Q329 169 347 141 Q415 72 480 106 V290 H0Z" fill="#387568"/>
+<path d="M147 226 Q220 137 292 186 Q330 202 394 129 Q441 95 480 132 V290 H0Z" fill="#285c51"/>
+<path d="M0 290 Q80 243 154 233 T295 216 Q408 222 480 179 V290Z" fill="#0d332e"/>
+<g fill="none" stroke="#c4c78f" stroke-width="1.5">
+<path d="M18 288 Q183 219 336 227 T480 208 M73 290 Q212 232 352 238 T480 222 M130 290 Q238 249 348 250 T480 238 M195 290 Q276 264 372 266 T480 251 M274 290 Q355 276 394 278 T480 267"/>
+<path d="M264 222 L337 283 M328 224 L418 277 M194 230 L232 281"/>
+</g>
+<path fill="#e1d1a8" d="M160 215v-35h86v35z"/><path fill="#132d2a" d="M144 181q42-8 60-34q18 26 58 34l-10 6h-99zM194 193h18v22h-18z"/>
+<path fill="#e2ab5e" d="M170 192h14v12h-14zM222 192h14v12h-14z"/>
+<g fill="none" stroke="#f4dfb3" stroke-linecap="round" stroke-width="2"><path d="M80 124q8-2 14 4q7-9 14-9M112 102q6-1 10 4q3-6 10-6M150 116q7-1 13 4q4-6 11-7"/></g>
+<path d="M480 26Q428 73 358 36M432 53Q391 101 365 98" fill="none" stroke="#0e302c" stroke-width="8" stroke-linecap="round"/>
+<g id="petal" fill="#f19f91"><circle cx="357" cy="38" r="9"/><circle cx="367" cy="31" r="9"/><circle cx="378" cy="38" r="9"/><circle cx="374" cy="49" r="9"/><circle cx="362" cy="49" r="9"/><circle cx="367" cy="41" r="4" fill="#ffdc83"/></g>
+<use href="#petal" x="75" y="13"/><use href="#petal" x="41" y="1"/><use href="#petal" x="15" y="51"/>
+</svg><div class="copy"><div class="edition">TAOYUAN TOGETHER　/　0.7.3.2　/　BETA</div><h1>联机前，请先备份</h1><p>Back up your saves before playing together.</p><a href="#zh">中文</a><a href="#en">English</a></div></div></header>
+<div class="wrap layout"><nav aria-label="语言 / Language"><strong>语言 / Language</strong><a href="#zh"><span>01</span>中文</a><a href="#en"><span>02</span>English</a></nav><main>
+<section id="zh"><h2><span>01</span>测试版说明与免责声明</h2><h3>请先备份，再进房</h3><p>这是为《桃源村日志》制作的非官方联机模组。请使用与模组匹配的正版 Steam 游戏。这款启动器由 AI 编写。作者和朋友们一起试玩，每轮都根据实际遇到的问题反复修改。人工测试时间有限，我们也用 AI 辅助做了多轮房主和访客双端测试。</p>
+<p>0.7 系列累计执行了上千次自动检查，涉及物品交接、背包升级、访客箱、退房保存、过夜和跨地图同步。其中包含重复验证和基础检查，每次只核对一个具体结果。多人长时间游玩、不同网络环境与其他模组的组合仍可能出现问题。我们已尽力修复发现并能复现的问题，也会继续更新。</p>
+<h3>存档与风险</h3><ul><li>在 Steam 里使用访客箱保护需要安装加载器。首次安装前会单独提示。游戏更新、移动同游资料或与其他模组冲突可能导致保护失效。退出游戏后可在启动器的「箱子保护」中卸载。</li><li>第一次体验建议用测试档。升级或联机前，请退出游戏，备份整个单机存档目录 jtnxrzlm 和自己的 TaoyuanTogether_Data，分别保存。不要把身份文件或整个数据目录发给其他人。</li><li>访客导入时会创建独立的同游角色副本。正常退房会更新副本。房主关闭房间前，请先确认农场已保存。等所有保存完成后再退出。不要在 Steam 单机和同游中同时读写同一份档。</li><li>程序崩溃、网络中断、磁盘空间不足、强行退出、版本差异和模组冲突都可能导致进度回退、物品丢失或存档损坏。发现异常请停止写入，保留现场文件和最近一份完整备份，避免反复覆盖。</li></ul><h3>责任范围</h3><p>本测试版按现状提供，无法保证在所有设备和游戏版本上都能正常工作，也无法保证找回丢失的进度。在适用法律允许的范围内，作者及参与测试的朋友不承担因使用本模组造成的存档损坏、数据丢失或其他损失的赔偿责任。此说明不影响依法不能排除或限制的权利和责任。</p>
+<h3>反馈与更新</h3><p>如遇问题，请说明模组版本、你是房主还是访客、所在地图、操作步骤和大致时间。可附已遮住个人路径和账号信息的日志片段。请勿发送密码、身份文件、房间码或中继接入码。</p>
+<p class="note">联系作者　<b>luomou12138@Gmail.com</b></p></section>
+<section id="en" lang="en" class="en-text"><h2><span>02</span>Beta notice and disclaimer</h2><h3>Back up your saves before joining</h3><p>This is an unofficial multiplayer mod for Halcyon Days at Taoyuan. Use a licensed Steam copy and a supported game build. AI wrote the launcher. The author and friends played together and revised it repeatedly as they found problems. With limited time for manual testing, they also used AI to help run repeated host and guest tests.</p>
+<p>We have run over a thousand automated checks across the 0.7 releases. These include basic checks and reruns as well as checks for trades, bag upgrades, private chests, saving on exit, overnight progress and map changes. Long sessions, other networks and combinations of mods can still expose problems. We have worked to fix the issues we could reproduce and will keep updating the mod.</p>
+<h3>Protecting your saves</h3><ul><li>Protecting the guest chest in Steam requires a loader. Setup asks before installation. Game updates, moving co-op data or conflicting mods may disable protection. Exit the game and select Chest guard in the launcher to remove it.</li><li>Start with a test save. Before updating or hosting, close the game and back up the entire jtnxrzlm solo save folder and your TaoyuanTogether_Data folder. Keep both backups. Never share your identity files or your whole data folder.</li><li>Importing creates a separate guest copy. Saving when you leave updates this copy. Hosts should save their farm before closing the room. Wait for saves to finish before exiting. Never open the same save in Steam single-player and co-op at the same time.</li><li>Crashes, lost connections, disk space limits, forced exits, version differences and mod conflicts can cause lost progress, missing items or damaged saves. If something looks wrong, stop saving. Keep the affected files and the last complete backup.</li></ul><h3>Responsibility</h3><p>This beta is provided as is. Compatibility and recovery of lost progress cannot be guaranteed. To the extent permitted by applicable law, the author and volunteer testers accept no liability for damaged saves, data loss or other losses arising from use of this mod. This notice does not limit any rights or responsibilities that cannot legally be excluded or restricted.</p>
+<h3>Feedback and updates</h3><p>Include the mod version, host or guest role, map, steps and approximate time of the issue. Remove personal paths and account details from logs. Never send passwords, identity files, room codes or relay access codes.</p>
+<p class="note">Contact the author　<b>luomou12138@Gmail.com</b></p></section>
+</main></div><footer><div class="wrap"><span>桃源同游  ·  Taoyuan Together  ·  0.7.3.2</span><a href="#top">回到开头 / Top ↑</a></div></footer></body></html>

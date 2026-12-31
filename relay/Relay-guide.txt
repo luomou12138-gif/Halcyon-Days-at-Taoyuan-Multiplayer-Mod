@@ -1,0 +1,21 @@
+Taoyuan Together 0.7.3.2   /   Optional private relay   /   Protocol 18
+
+Steam rooms and existing LANs do not need a relay. A trusted operator may run one if players cannot reach the host directly. The relay pairs players and forwards data. The host still runs the farm. The operator can see network addresses, traffic volume and timing. Gameplay travels over a separate TLS connection. No public service or port forwarding is included.
+
+Build with the .NET 8 SDK using Build.ps1 -RelayOnly. Place TaoyuanRelay.dll and TaoyuanRelay.runtimeconfig.json together. Install the .NET 8 runtime on the server. Check it with dotnet --list-runtimes. Public and Linux deployments have not been tested end to end.
+
+Local-only test
+dotnet TaoyuanRelay.dll
+
+For a trusted server, replace the documentation address below with a reachable IPv4 address. Restrict access to intended players. Keep the firewall on.
+dotnet TaoyuanRelay.dll --bind 0.0.0.0 --public 203.0.113.20 --port 27632
+
+Use --bind for a local interface. --public needs an IPv4 address. If an existing mapping uses a different public port, specify --external-port. It only advertises the mapping.
+
+1. Give the complete TYG1 access code privately to the host. Do not share it with guests.
+2. The host loads the farm, opens F2, selects the relay option and pastes the access code. Check the address and port, then choose Back up & host.
+3. Once the room is open, send only the TY1R room code from Party to guests.
+4. Guests press F2 at the title, paste the room code and check the relay address. Create or import a character on first visit. Each person needs a separate licensed Steam account. Up to four people including the host may play.
+5. Save the host farm first. Guests save and leave. The host closes the room. Stop the relay last with Ctrl+C.
+
+Each relay restart invalidates the access code and ends the sessions. Every new room needs a new room code. Check the runtime, port availability and addresses if the service cannot start. Never include private codes in screenshots or reports.

@@ -1,0 +1,116 @@
+Taoyuan Together 0.7.3.2 beta     2–4 players     Windows x64     Protocol 18
+Fixes a loading stall when Steam restores a linked character whose FarmToolRack0 entry lacks companion data. Close the game and back up your co-op data and single-player saves first. Update in the original launcher folder. Keep TYCoopRuntime and the custom location file. Click Play Together to update the Steam chest guard. Accept the first-time prompt if needed. Exit fully at the title screen, load the same character from Steam, and save normally once. The guard restores missing rack data in memory. It does not issue new tools or downgrade saves made by a newer game.
+
+In Farm access, choose a name from the top-left list for a live change. Choose New guests to set defaults for future arrivals. Clearing and harvesting pay the worker directly. Ground pickup only controls loose drops collected with G.
+
+Before you play
+
+Each person needs a licensed Steam copy of Halcyon Days at Taoyuan, build 25930170, on a separate account. Sign in to Steam first. Use the same mod version. Both languages can play together. The English package changes the launcher and mod menus. It leaves the base game's language, player names and chat alone.
+
+Exit the game. Back up the entire jtnxrzlm save folder and your own TaoyuanTogether_Data folder. Keep the copies somewhere separate. Try a test save first. Read “Risks & disclaimer” in the launcher before you start.
+
+Extract the whole package to a short, writable local path outside the game folder. Allow at least 2.5 GB for setup. Run TaoyuanTogether.exe and choose Play Together. If needed, use Browse to select the original -X-.exe. First launch can take a few minutes. Wait for the F2 prompt. Co-op runs from a separate copy. Steam launch options stay unchanged.
+
+On first use, the launcher asks to install the guest chest guard. Choose Yes to add a loader and the guard to the Steam game folder. After that, just press Play in Steam. The first launch may take longer. Choose No to skip installation.
+
+Use the chest as usual. The guard keeps the linked chest in place even when empty. Other advanced wooden chests still work normally. The guard does not start co-op, write saves or change Steam launch options. Setup adds the TaoyuanChestGuard folder, winhttp.dll and doorstop_config.ini. If a conflicting file or loader is present, setup stops and shows a warning. Keep TYCoopRuntime and TaoyuanTogether_Data in place so the guard can identify your chest. Run the launcher again if you move them. To uninstall, exit the game and select Chest guard in the launcher. The chest and your saves remain intact. If the game and launcher are on different drives, the disabled component folder may remain. Check compatibility after game updates. Leave the chest in place when protection is inactive.
+
+To switch back, wait for all saves to finish, exit the game completely and start it from your Steam library.
+
+Upgrading from an earlier version? Close both the game and the old launcher. Back up each player's data. Replace the launcher and documentation in your own existing co-op folder. Keep your TYCoopRuntime folder and any custom 同游位置.txt file. Never pass your runtime, player.id or personal data folder to friends. Guests upgrading from 0.6.0 should first rejoin their original farm online and save there before opening an offline copy. Do not mix versions in a room.
+
+Host or join
+
+Host    Load a co-op save, finish the opening and save normally at least once. When you can walk freely on your farm, press F2 and choose Steam, then Back up & host. Share the code from Party privately. The backup contains your last saved progress.
+
+Guest    Stay at the title screen. Press F2 and paste the full room code. New / Resume starts from zero on your first visit and resumes your character when you return to this farm, even after a name change. Import save is available on the first visit. Use the arrows to check the character and save date, then confirm. The game creates a separate guest save and leaves your original intact. Open the guest copy in Steam single-player to continue later.
+
+Add host saves only fills in missing local saves for hosting. It does not choose a guest character. Hosts can open Party and select Stats to review a guest's skills, recipes and experience.
+
+Find your friends and chat
+
+M    See names, portraits and locations. Outdoor markers show live positions. Indoor markers point to the building. The world map groups miners at the entrance. The mine map uses colored dots for rooms. Expand it to see portraits.
+
+F1, T or Enter    Open compact chat above the hotbar. Enter sends, including the number pad key. With an input method, first confirm the characters, then press Enter again. Esc closes chat and keeps your draft. Select Emotes to mix any of 30 in-game faces with text. Keys already assigned by the game take priority.
+
+The key just below Esc and left of 1    Open the quick emote picker. Select one to send it without changing your draft. Esc or the same key closes the picker. The period key keeps its original tool action.
+
+Short messages appear above the speaker for about four seconds. Longer messages wrap and use several pages. Only players in the same area and mine room see bubbles. Disable them in Chat. Players elsewhere can still read the chat log. The preview above the hotbar holds up to four lines, including emotes, and fades after about nine seconds. There are no unread alerts. Use Up and Down for your own history and the wheel or Page Up / Page Down for the log. Select Quick in compact chat for four preset messages. A message can use up to 120 characters, including the bracketed text behind emotes. The latest 100 entries are kept until you leave.
+F2 → Chat lets you toggle the chat preview, trade notices and speech bubbles separately. Trade notices are private to the buyer and seller. Hiding them never changes a trade or collection. Emotes use the game’s animations.
+
+F2    Toggle the co-op panel. F3    Mark a nearby spot for 12 seconds.
+Press G near a pickup or chest during free movement. The game handles G in its own bag. F5 opens your private chest only inside your farmhouse.
+F8 and F6 still open the panel and place markers. F7 and F9 are unbound. Esc closes a co-op window. During play, Esc opens the game menu. Other players can still act. When a guest opens a menu the host’s clock continues to govern the farm.
+
+Permissions and farm work
+
+In F2 → Farm access, the host can set defaults before anyone joins. Changes only affect future arrivals without an individual override. Select a name to edit that person’s access or choose Use preset to apply the defaults. Settings survive reconnects until the room closes. Tilling, watering, harvesting, clearing, trades, jobs and mining start enabled. Uprooting with a shovel needs a separate grant. Guests can see the nearest 512 ground drops in the same area. Picking them up needs a separate grant. Chest viewing, deposits and withdrawals are separate. Disabling viewing also disables both transfers.
+
+Guests can till, fertilize, sow, water and harvest with permission once the farm is synced, even while the host is mining, in town or indoors. The worker spends their own supplies and receives the harvest. If the host changes areas, wait for sync before trying again. Clearing debris and placing furniture still require the host in the same area. Use fertilizer after tilling and before planting. Mixed flowers follow the host's colors. With permission you can place ordinary furniture on the same farm or in a matching house level and use wooden, bamboo and advanced wooden chests. Buildings, flooring, fences, beds and production facilities remain under host control. Guests can request a farm refresh if the view differs.
+
+Trade    Stand within four tiles in the same area. Choose a recipient, a bag slot and up to 20 items. Confirm and wait for acceptance. Free bag space first. Grayed-out slots are unavailable.
+The mod saves a new co-op slot when the host sends or accepts a gift or a guest deposits or withdraws items from a shared chest. Always load the latest save for this farm. Earlier slots allow viewing the chest but block transfers, withdrawals, deposits and market settlements.
+
+Quests    The host's tracked quest is shared by default. Check the details for its place and time. A villager may be elsewhere now. Take, turn in and collect rewards for your own quests. The game's NPC relationships remain available. There is no player marriage feature.
+
+Jobs and rewards
+
+Choose F2 → Market → Farm jobs → Post job. On one screen, select tilling, sowing, watering or harvesting, choose 4, 8, 16, 32 or 64 tiles, and pick up to 20 ordinary items from one bag slot. Confirming reserves the reward. Quest, story, ending, romance, key and unlisted items are excluded.
+
+The host and guests with Trade & market access can post. A job has one worker. Each player can take one job at a time and cannot take their own. You need the matching farm permission. Only changes on the host's farm count. A tile counts once.
+
+The poster can choose Reassign before completion. This clears the count and reopens the job to others. The previous worker cannot take it again until the poster lifts the restriction. Workers can also abandon a job. Cancel job refunds an unclaimed listing with no worker. A completed reward belongs to the worker. Collect it from Taken after making bag space. When the host pays or collects on the farm, the mod creates a new save. Load the newest one. Jobs pause if you load a save from before settlement.
+
+Barter
+
+Open Market → Barter → List goods. The host and every guest with trading access can each have three active listings. A full room can have twelve. Pick stock from the bag and payment from the catalog. Set both quantities per lot, the number of lots and an optional cap per player. Confirming reserves the full stock, combining matching bag stacks if needed.
+
+Buyers choose lots with the minus and plus buttons, type a number or choose Max. Only the lot count is editable. Caps apply per person per listing and survive reconnects. Sold-out listings close automatically. Both players must choose Market → Barter → Collect to put goods in their bags. Buyers collect purchases. Sellers collect payments and unsold goods. Use Collect all for several goods at once. Both players need an empty bag slot to trade. When your bag is full, others cannot send you items either. Free a slot to resume. Purchases, rewards and refunds already owed wait for collection and do not go to your mailbox. Unconfirmed trades wait for the players involved to return.
+
+Share ordinary wood, stone and common ores. Contribution vouchers, rare materials such as cat fur, calf horns and wild boar milk teeth, key items, ending items, event items, DLC and other special items cannot pass between players. This applies to drops, shared storage, gifts, job rewards and barter even when all guest permissions are enabled.
+
+Both sides must use ordinary supplies or standard crafted goods in the catalog. Key, story, event, DLC, special and uniquely tagged items are excluded. For example, list four lots of two wooden chests for one stone per lot, capped at one lot per person. Eight chests are reserved. Each guest can spend one stone to receive two chests.
+
+Explore the mines
+
+At the mine entrance, the host opens F2, chooses Party, then Mine party and selects an unlocked, unoccupied floor. Guests can accept from a safe area with F2. The host may depart early with ready players. Complete the entrance tutorial with Sheng Wuqiang and Chu Youfeng first. Guests may assist on the host's deeper floors without changing their own story or unlocks. Mining access is required. The Fire Cave also needs ending access.
+Party size sets HP for the entire floor. Bosses have 1.75×, 3× or 4× HP for two, three or four players. Regular enemies have 1.6×, 2.2× or 2.8× HP, rounded to the nearest integer. Splitting up or disconnecting does not refill enemies. A guest who disconnects returns to the farm and must wait until the current expedition ends. When everyone leaves the floor it resets. Fight in the same chamber. Each active fighter receives a private copy of regular loot. Normal trade restrictions still apply. Only the host receives boss rewards and story progress.
+Guests borrow the host's weapon and armor at departure. The selected weapon takes priority, followed by the first eligible weapon in the host's bag. Select slot 1 or press 1 to fight with the borrowed weapon. Your item stays in slot 1, safe from trades. While using a borrowed weapon, sorting and row switching are paused. You can still move items in other slots. Borrowed gear cannot be traded and never enters your save. Leaving the mine or ending co-op restores your own gear. Slots without an eligible loan keep your own equipment.
+
+Ordinary ore nodes are shared. The player doing the work gets the drop through their game. An ordinary door costs only the opener one temporary key stone. Statues, ordinary chests and key sources are personal. Temporary stones cannot enter the guest chest. A guest who saves underground can keep exploring, but the save records an exit. Reload at the farm with one ordinary stone for each unused temporary stone. The Fire Cave boss gate and entry require Ending events access. You can still leave if permission is withdrawn.
+
+End the day
+
+In Party, choose Ready for bed. When everyone is ready, the day ends. Each player sees the night summary and wakes at home the next day. Cancel before settlement to withdraw. A solo host can use Sleep until morning. To skip the vote, the host selects Force sleep for all in Farm access, then Confirm for all. Both paths wait for active operations and save visitor progress first.
+
+Play while the host is away
+
+Save and return to the title. Press F2, choose Offline guest saves and select the farm. A previously verified account can play in Steam offline mode. The license is checked again online. Look for the blue-gray wooden chest just right of the tool rack by the farmhouse. In co-op and offline guest saves, approach it and press G. Walking away closes it. Inside your farmhouse you can also use F5. Everyone sees the same chest, but each player has 50 private slots. You can use it before reading the one-time letter. The host’s items save with the farm. Guests share their own contents with the offline copy of this farm. Extra slots from older versions allow withdrawals only.
+
+For this guest and farm, online and offline play share ordinary inventory, the private chest, NPC friendship, known birthdays, gift history, some conversations and the recipes, crafting plans and building plans you have learned. Switching between two desk saves on the same in-game date does not reset a villager’s daily gift limit. Each player can learn the same plan independently. Only the host controls construction. During co-op the host’s skip settings apply to cooking, tangrams and herb gathering. Your local settings are preserved. Fishing is unchanged. Offline terrain, buildings, quests, engagements, dates and endings stay separate.
+
+Special imports wait in the private chest for host approval. Fire Phoenix items and related ending scenes require Ending events access. Bound quest or relationship items, mounts, animals, DLC and items with unique state stay in their respective worlds. Eligible equipment and items in the Q slot travel with your character.
+
+Saving and the private chest
+
+Finish trades first. Hosts should return to the farm and choose Party, then Create new save. Load the newest save next time. Guests should choose Leave room, then Save & exit. The host closes the room last. Closing does not save the host's farm. Offline guests can save and return to the title via F2. While free to move, guests save about every two minutes online and every 45 seconds offline.
+
+When starting from Steam, load your separate guest save. If you import it into another farm, the original guest chest and its contents stay with the original save. On the first successful sync, the mod looks for a safe spot just right of the tool rack for a numbered wooden chest. If that spot is taken, it checks inside your farmhouse and retries on a later save if necessary. Existing linked chests stay in place. Use the game’s normal interaction key (E by default). With protection installed, you can open the linked chest but cannot move or dismantle it. F5 requires the co-op launcher.
+
+Bag equipment supports 20, 30, 40 or 50 slots. Ordinary items that do not fit go to the solo guest chest when possible. Special and ending items do not transfer automatically through the native chest. After changing its contents in single-player, save normally before returning to the same farm.
+
+Wait for a successful save. Leaving uses the game's desk save function during the day. You do not have to sleep to save. The guest copy keeps eligible items, skill experience, learned recipes and crafting plans, friendship and conversation progress. The date, buildings, fields, regular chests, quests, marriage and ending of each world stay separate.
+
+Removal or room closure starts a safe-save check. During an area change the client may wait briefly. Forced termination, disk errors, trades or an unfinished night can lose recent progress. The last successful save is the recovery point. Do not write to the same save from Steam and co-op simultaneously. If both have changed, the mod keeps both files and pauses the merge.
+
+Find home.previous in the guest folder for the prior copy. Only the linked guest .save file syncs. A new save slot created in the base game does not inherit the link. Never replace just the guest .save file or share an identity file.
+
+Connections and troubleshooting
+
+Steam, Direct and private relay sessions all require online license verification. On an existing reachable LAN, Direct uses TCP 27631 by default. The host selects an address guests can reach. A private relay needs a separate deployment. The host enters a TYG1 access code. Guests receive only a TY1R room code. Share a fresh code privately each time the room opens.
+
+Open F2, Party, then Network to see round-trip time, loading spikes, frame intervals, save times and portrait traffic. You can turn off world map portraits and keep names and places. If F2 is missing, exit and check the build number and TYCoopRuntime\BepInEx\LogOutput.log. Redact personal paths, account details and private codes before sharing excerpts.
+
+Read the team's story    https://www.huxiu.com/article/4837581.html
+Steam store    https://store.steampowered.com/app/2678830/
+Contact the author    luomou12138@Gmail.com

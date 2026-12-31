@@ -1,0 +1,85 @@
+﻿桃源同游   0.7.0    /    第三方组件与来源
+
+本包是一款非官方联机模组。Steam、Unity、《桃源村日志》和各开源组件的名称及商标属于各自权利人。本包不含《桃源村日志》本体或存档。启动器需从玩家自己的本地安装读取已列入清单的文件。请不要分发生成的 TYCoopRuntime。
+
+启动器内包含以下未修改的上游归档及独立开发的 TaoyuanTogether.dll。
+
+1. BepInEx Unity.IL2CPP win-x64 6.0.0-be.794+54792c7，含 Doorstop、.NET Runtime 6.0.7 和上游依赖。
+https://builds.bepinex.dev/projects/bepinex_be/794/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.794%2B54792c7.zip
+SHA-256   0DB23E255F957D8C8E1EB5FA4C3A02487B14B9440EB2864ABF30E9EC76CA1F60
+
+2. BepInEx Unity 基础接口库 2021.3.45，用于本机生成 interop。
+https://unity.bepinex.dev/libraries/2021.3.45.zip
+SHA-256   3CFDE1613715C966CB8084087C37081ED5896871B39194D45A907A69DD7DA9E5
+
+BepInEx 和 UnityDoorstop 由上游以 GNU LGPL 2.1 发布，Il2CppInterop 采用 GNU LGPL 3。请查看 licenses 目录中的上游条款、版权和致谢。upstream-source 下附有这三套库对应版本的上游源码归档，使用的条款和构建说明在各自仓库中。这些归档无需解压即可游戏。上游源码位置如下。
+https://github.com/BepInEx/BepInEx/tree/54792c7
+https://github.com/NeighTools/UnityDoorstop/tree/v4.6.0
+https://github.com/BepInEx/Il2CppInterop/tree/0d422e3339dc68af78ed8c34361f551bf91717b7
+
+本包不限制按上游许可修改、调试和替换动态库。要测试自己编译的库，请先在单独的本地文件夹中运行 TaoyuanTogether.exe --prepare-only，关闭游戏，将修改后的库放到该独立副本相应位置，然后保持 Steam 已登录并从该副本直接启动 -X-.exe。原启动器在下次运行时会恢复原始运行库。上游提供的组件按各自许可提供，不附带担保。
+
+许可文件索引
+
+AsmResolver.txt
+https://raw.githubusercontent.com/Washi1337/AsmResolver/5aa0629348c523458780846b54a51f23ab8afced/LICENSE.md
+
+AssetRipper-CIL.txt
+https://raw.githubusercontent.com/AssetRipper/AssetRipper.CIL/eee7febc568b26ff48ef7475a0f810060b0875c6/LICENSE
+
+AssetRipper-Primitives.txt
+https://raw.githubusercontent.com/AssetRipper/AssetRipper.Primitives/d759b3db98bf2a1cb8c2181faf5d405610aac585/License.md
+
+BepInEx.txt
+https://raw.githubusercontent.com/BepInEx/BepInEx/54792c7/LICENSE
+
+Capstone.txt
+https://raw.githubusercontent.com/9ee1/Capstone.NET/b90e380c14e857865c94a355954236e678bd557c/LICENSE
+
+CapstoneNative.txt
+https://raw.githubusercontent.com/capstone-engine/capstone/master/LICENSE.TXT
+
+Cpp2IL.txt
+https://raw.githubusercontent.com/SamboyCoding/Cpp2IL/e57e5d5f1ccf7e59ee8e6ef90c4d267a2ab84d5b/LICENSE
+
+Disarm.txt
+https://raw.githubusercontent.com/SamboyCoding/Disarm/9f2061e964875002deab31259b8c892ddf1f25ce/LICENSE
+
+Dobby.txt
+https://raw.githubusercontent.com/jmpews/Dobby/master/LICENSE
+
+Doorstop.txt
+https://raw.githubusercontent.com/NeighTools/UnityDoorstop/v4.6.0/LICENSE
+
+DotNet.txt
+https://raw.githubusercontent.com/dotnet/runtime/v6.0.7/LICENSE.TXT
+
+DotNet-notices.txt
+https://raw.githubusercontent.com/dotnet/runtime/v6.0.7/THIRD-PARTY-NOTICES.TXT
+
+GPL-3.0.txt
+https://raw.githubusercontent.com/spdx/license-list-data/main/text/GPL-3.0-only.txt
+
+HarmonyX.txt
+https://raw.githubusercontent.com/BepInEx/HarmonyX/v2.10.2/LICENSE
+
+Iced.txt
+https://raw.githubusercontent.com/icedland/iced/601c40570d6c986c8e1a6a2e483dd2fdf5ade552/LICENSE.txt
+
+Il2CppInterop.txt
+https://raw.githubusercontent.com/BepInEx/Il2CppInterop/0d422e3339dc68af78ed8c34361f551bf91717b7/LICENSE
+
+MonoCecil.txt
+https://raw.githubusercontent.com/jbevain/cecil/0.11.4/LICENSE.txt
+
+MonoMod.txt
+https://raw.githubusercontent.com/MonoMod/MonoMod/master/LICENSE
+
+SemanticVersioning.txt
+https://raw.githubusercontent.com/adamreeve/semver.net/master/LICENSE
+
+TerraFX.txt
+https://raw.githubusercontent.com/terrafx/terrafx.interop.windows/fadce5a41fa5e6f0282e80e96f033d0a2c130991/LICENSE.md
+
+uTinyRipper.txt
+https://raw.githubusercontent.com/AssetRipper/AssetRipper.Primitives/d759b3db98bf2a1cb8c2181faf5d405610aac585/Licenses/uTinyRipper.md

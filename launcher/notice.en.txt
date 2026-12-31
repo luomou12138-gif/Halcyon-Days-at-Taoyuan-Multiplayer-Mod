@@ -1,0 +1,24 @@
+Taoyuan Together 0.7.3.2 | Beta notice and disclaimer
+
+Back up your saves before joining
+
+This is an unofficial multiplayer mod for Halcyon Days at Taoyuan. Use a licensed Steam copy and a supported game build. AI wrote the launcher. The author and friends played together and revised it repeatedly as they found problems. With limited time for manual testing, they also used AI to help run repeated host and guest tests.
+
+We have run over a thousand automated checks across the 0.7 releases. These include basic checks and reruns as well as checks for trades, bag upgrades, private chests, saving on exit, overnight progress and map changes. Long sessions, other networks and combinations of mods can still expose problems. We have worked to fix the issues we could reproduce and will keep updating the mod.
+
+Protecting your saves
+
+• Protecting the guest chest in Steam requires a loader. Setup asks before installation. Game updates, moving co-op data or conflicting mods may disable protection. Exit the game and select Chest guard in the launcher to remove it.
+• Start with a test save. Before updating or hosting, close the game and back up the entire jtnxrzlm solo save folder and your TaoyuanTogether_Data folder. Keep both backups. Never share your identity files or your whole data folder.
+• Importing creates a separate guest copy. Saving when you leave updates this copy. Hosts should save their farm before closing the room. Wait for saves to finish before exiting. Never open the same save in Steam single-player and co-op at the same time.
+• Crashes, lost connections, disk space limits, forced exits, version differences and mod conflicts can cause lost progress, missing items or damaged saves. If something looks wrong, stop saving. Keep the affected files and the last complete backup.
+
+Responsibility
+
+This beta is provided as is. Compatibility and recovery of lost progress cannot be guaranteed. To the extent permitted by applicable law, the author and volunteer testers accept no liability for damaged saves, data loss or other losses arising from use of this mod. This notice does not limit any rights or responsibilities that cannot legally be excluded or restricted.
+
+Feedback and updates
+
+Include the mod version, host or guest role, map, steps and approximate time of the issue. Remove personal paths and account details from logs. Never send passwords, identity files, room codes or relay access codes.
+
+Contact the author   luomou12138@Gmail.com
