@@ -1,0 +1,26 @@
+# Game files, generated bindings and local player data
+/TYCoopRuntime/
+/TaoyuanTogether_Data/
+/jtnxrzlm/
+/BepInEx/
+/tools/
+/.build/
+/dist/
+/release-*/
+/.vs/
+**/bin/
+**/obj/
+*.save
+*.save.*
+*.dmp
+*.log
+*.pdb
+*.dll
+*.exe
+*.rsp
+*.user
+*.bak
+player.id
+同游位置.txt
+.env
+.env.*
